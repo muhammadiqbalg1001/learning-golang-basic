@@ -9,5 +9,9 @@ func main() {
 	// firstName = "Muh"
 	// lastName = "Bale"
 
-	fmt.Print("halo ", firstName, " ", lastName, "!\n")
+	var umur uint8 = 25
+	var ipk = 3.28
+	var lulusan = true
+
+	fmt.Println("halo nama saya ", firstName, " ", lastName, " umur saya ", umur, " IPK saya ", ipk, " saya lulusan universitas gunadarma tahun 2026 ", lulusan, "!\n")
 }
